@@ -6,6 +6,7 @@
 # Resources
 * [Windows Virtual Machines](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 * [Linux Virtual Machines](https://www.osboxes.org/)
+* [VMWare](https://marketplace.cloud.vmware.com/)
 
 # Tools
 [Volatility - Forensic Memory Analysis](https://www.volatilityfoundation.org/)
