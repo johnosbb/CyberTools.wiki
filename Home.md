@@ -10,8 +10,10 @@
 * [VMWare](https://marketplace.cloud.vmware.com/)
 
 # Tools
-[Volatility - Forensic Memory Analysis](https://www.volatilityfoundation.org/)
-[Disable Win Tracking Tools](https://github.com/10se1ucgo/DisableWinTracking) and [The latest fork of the project](https://github.com/bitlog2/DisableWinTracking)
+* [Volatility - Forensic Memory Analysis](https://www.volatilityfoundation.org/)
+* [Disable Win Tracking Tools](https://github.com/10se1ucgo/DisableWinTracking) and [The latest fork of the project](https://github.com/bitlog2/DisableWinTracking)
+* 
+
 
 # Google
 [Check devices accessing your account](https://myaccount.google.com/device-activity?pli=1)
